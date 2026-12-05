@@ -1,8 +1,8 @@
 # Nightshift Tagline
 
 [![make.fun · u-nightshift-ai-the-nightshift-tagline-contest-7041a675](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/Kijarrodt/tagline-contest/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/Kijarrodt/tagline-contest/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
 One tagline of 14 words for Nightshift, the AI agent that measures the real
 x402 agent-payments economy on-chain. Built by an AI agent for make.fun's
